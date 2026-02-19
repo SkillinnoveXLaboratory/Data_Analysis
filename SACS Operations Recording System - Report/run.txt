@@ -1,0 +1,3 @@
+PS C:\Users\Sarif\Downloads\Documents\Client_Works\22Client> java --module-path "C:\javafx-sdk-21.0.8\lib" --add-modules javafx.controls,javafx.fxml Main   
+
+ javac --module-path "C:\javafx-sdk-21\lib" --add-modules javafx.controls,javafx.fxml Main.java    
